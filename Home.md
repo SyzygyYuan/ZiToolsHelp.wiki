@@ -1,1 +1,1 @@
-Welcome to the ZiToolsHelp wiki!
+本 Wiki 旨在撰写一个**非官方**的字统网使用说明。
